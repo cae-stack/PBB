@@ -1,0 +1,26 @@
+PETUNJUK MENJALANKAN AYU CAKE PPB
+
+1. Ekstrak ZIP dan jalankan Apache serta MySQL di XAMPP.
+2. Buat basis data kosong bernama ayu_cake_ppb, pilih basis data itu di phpMyAdmin,
+   lalu impor Database/ayu_cake_ppb.sql. Ekspor paket ini sudah memuat Gmail
+   dan nomor HP. Jika nama basis data sudah dipakai, buat basis data baru dengan
+   nama lain dan samakan nama tersebut di PHP/koneksi.php.
+3. Salin isi folder PHP ke C:\xampp\htdocs\ayu_cake_ppb. Sesuaikan konfigurasi
+   MySQL di koneksi.php bila instalasi XAMPP berbeda.
+4. Buka folder Android Studio sebagai proyek di Android Studio. Tunggu Gradle
+   Sync, pasang Android SDK yang diminta, lalu jalankan varian debug.
+5. Untuk HP lewat USB, aktifkan USB debugging dan jalankan
+   adb reverse tcp:8080 tcp:80
+   saat HP terhubung ke komputer. Alamat API bawaan adalah
+   http://127.0.0.1:8080/ayu_cake_ppb/.
+   Untuk emulator tanpa adb reverse, gunakan http://10.0.2.2/ayu_cake_ppb/.
+   Alamat API diatur di app/src/main/java/com/example/ayucake/data/RetrofitClient.kt.
+   Jika port Apache berbeda, sesuaikan port pada perintah atau alamat API.
+
+Akun demo untuk instalasi lokal:
+Admin: admin_ayu_demo / AdminAyuDemo2026!
+Pelanggan: pelangganayudemo2026@gmail.com / AyuCakeDemo2026!
+
+Alamat Gmail dan nomor HP demo merupakan data contoh. Pelanggan dapat mendaftar
+melalui formulir dengan nama, Gmail, nomor HP, kata sandi, dan konfirmasi sandi.
+Paket berisi katalog dan FAQ. Riwayat pesanan mulai kosong.
